@@ -1,0 +1,7 @@
+{
+  "name": "88天学会印尼语1.1",
+  "description": "A conversational AI app for Chinese speakers to learn Indonesian (Bahasa Indonesia) through roleplay, grammar correction, and pronunciation practice.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
